@@ -1,0 +1,79 @@
+experiment:
+  name: allclear-clear-weighted
+  task: codec
+data:
+  root: data/allclear
+  image_size: 256
+  rgb_bands:
+    - 4
+    - 3
+    - 2
+  detector_bands:
+    - 8
+    - 4
+    - 3
+    - 2
+  cloud_mask_band: 2
+  reflectance_scale: 10000.0
+  valprop:
+    source_split: val
+    expected_source_frames: 2039
+    proportional_target: 500
+    expected_frames: 501
+    expected_rois: 24
+    selection_seed: 42
+    canonical_prefix: data/allclear/valprop
+    expected_bin_counts:
+      "0": 761
+      "1": 86
+      "2": 138
+      "3": 114
+      "4": 940
+    ordered_paths_sha256: 54f67283b5884f886681a37af10287f39250e0482ce1174cebf3432440a22d9c
+  train_crop: center
+  eval_crop: center
+model:
+  family: improved_checkerboard
+  encoder_size: full
+  N: 192
+  M: 192
+  entropy_backend: ranskit
+method:
+  detector:
+    architecture: unet_medium
+    input_channels: 4
+    base_channels: 64
+    frozen: true
+    checkpoint:
+  inference_uses_detector: false
+  inference_transmits_mask: false
+loss:
+  objective: clear_weighted_mse
+  rate_weight: 300.0
+  epsilon: 1.0e-8
+training:
+  epochs: 120
+  min_epochs: 12
+  batch_size: 16
+  learning_rate: 5.0e-5
+  auxiliary_learning_rate: 1.0e-3
+  weight_decay: 0.0
+  validate_every: 2
+  best_metric: rd_loss
+  scheduler_factor: 0.5
+  scheduler_patience: 3
+  scheduler_threshold: 1.0e-4
+  scheduler_min_learning_rate: 5.0e-6
+  early_stopping_patience: 8
+  early_stopping_min_delta: 1.0e-4
+runtime:
+  seed: 42
+  device: auto
+  workers: 12
+  pin_memory: true
+  persistent_workers: true
+  prefetch_factor: 4
+  matmul_precision: high
+  cudnn_benchmark: true
+  amp: false
+  output: runs

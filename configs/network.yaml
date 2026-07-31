@@ -1,0 +1,251 @@
+experiment:
+  name: allclear-progressive-network
+  task: network-trace
+network:
+  scheduler: dpmw
+  trace_input:
+  trace_sha256:
+  reference_trace_input:
+  reference_trace_sha256:
+  capacity_bytes: []
+  contacts: 30
+  backlog_seed: 400
+  capacity_fraction: 0.25
+  profile: interrupted
+  event: s6_d3_capped_recovery
+  score_cohort: combined
+  storage_limit_bytes:
+  output: runs/network/trace.json
+protocol:
+  arrivals_per_contact: 300
+  target_mean_cloud_fraction: 0.9
+  layer_header_bytes: 16
+  base_deadline_contacts: 1
+  full_deadline_contacts: 3
+  storage_capture_volumes: 3
+  storage_reference: cloud-agnostic validation mean full progressive bytes
+  packet_resumption: byte_offset
+  physical_contact_shape:
+    - 36573795902
+    - 36908102028
+    - 36984431631
+    - 35723426235
+    - 32281076177
+    - 26556960906
+    - 20099144870
+    - 17536369067
+    - 21858080622
+    - 28424565428
+    - 33540598980
+    - 36289875398
+    - 37051747880
+    - 36792060130
+    - 33173430661
+  capacity_response:
+    contacts: 15
+    codec_seeds:
+      - 42
+      - 43
+      - 44
+      - 45
+    capacity_fractions:
+      - 0.2
+      - 0.3
+      - 0.4
+      - 0.5
+      - 0.75
+      - 1.0
+      - 1.25
+    backlog_seeds:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+    profiles:
+      physical:
+        - 36573795902
+        - 36908102028
+        - 36984431631
+        - 35723426235
+        - 32281076177
+        - 26556960906
+        - 20099144870
+        - 17536369067
+        - 21858080622
+        - 28424565428
+        - 33540598980
+        - 36289875398
+        - 37051747880
+        - 36792060130
+        - 33173430661
+      outage_recovery:
+        - 0
+        - 4
+        - 8
+        - 12
+        - 16
+        - 20
+  heldout:
+    contacts: 30
+    codec_seeds:
+      - 42
+      - 43
+      - 44
+      - 45
+    backlog_seeds:
+      - 400
+      - 401
+      - 402
+      - 403
+      - 404
+    capacity_fractions:
+      - 0.25
+      - 0.35
+    profiles:
+      - interrupted
+      - matched_control
+    events:
+      - id: s6_d3_capped_recovery
+        start_contact: 6
+        duration_contacts: 3
+        recovery: capped
+      - id: s12_d1_uncompensated
+        start_contact: 12
+        duration_contacts: 1
+        recovery: none
+      - id: s18_d2_capped_recovery
+        start_contact: 18
+        duration_contacts: 2
+        recovery: capped
+    schedulers:
+      - dpmw
+      - fixed_two_stage
+      - deadline_interleave
+  references:
+    oracle_time_limit_seconds: 30
+    oracle_mip_rel_gap: 0.000001
+    bootstrap_replicates: 100000
+    bootstrap_seed: 20260801
+network_grid:
+  expected_valprop_rows: 501
+  expected_test_rows: 4052
+  traces:
+    42:
+      ca_valprop:
+        path:
+        sha256:
+        summary_path:
+        summary_sha256:
+      cw_valprop:
+        path:
+        sha256:
+        summary_path:
+        summary_sha256:
+      ca_test:
+        path:
+        sha256:
+        summary_path:
+        summary_sha256:
+      cw_test:
+        path:
+        sha256:
+        summary_path:
+        summary_sha256:
+    43:
+      ca_valprop:
+        path:
+        sha256:
+        summary_path:
+        summary_sha256:
+      cw_valprop:
+        path:
+        sha256:
+        summary_path:
+        summary_sha256:
+      ca_test:
+        path:
+        sha256:
+        summary_path:
+        summary_sha256:
+      cw_test:
+        path:
+        sha256:
+        summary_path:
+        summary_sha256:
+    44:
+      ca_valprop:
+        path:
+        sha256:
+        summary_path:
+        summary_sha256:
+      cw_valprop:
+        path:
+        sha256:
+        summary_path:
+        summary_sha256:
+      ca_test:
+        path:
+        sha256:
+        summary_path:
+        summary_sha256:
+      cw_test:
+        path:
+        sha256:
+        summary_path:
+        summary_sha256:
+    45:
+      ca_valprop:
+        path:
+        sha256:
+        summary_path:
+        summary_sha256:
+      cw_valprop:
+        path:
+        sha256:
+        summary_path:
+        summary_sha256:
+      ca_test:
+        path:
+        sha256:
+        summary_path:
+        summary_sha256:
+      cw_test:
+        path:
+        sha256:
+        summary_path:
+        summary_sha256:
+  common_detector:
+    path:
+    sha256:
+  heldout_audits:
+    selection:
+    trials:
+    contact_timings:
+    scheduler_audits:
+  capacity_outputs:
+    raw_trials: runs/network/capacity_trials.csv
+    publication_capacity: runs/network/progressive_capacity.csv
+    publication_controls: runs/network/progressive_controls.csv
+    inference: runs/network/capacity_inference.csv
+    thresholds: runs/network/capacity_thresholds.csv
+    publication_quality: runs/network/network_quality.csv
+    summary: runs/network/capacity_summary.json
+  heldout_outputs:
+    raw_trials: runs/network/heldout_trials.csv
+    publication_capacity: runs/network/dpmw_capacity.csv
+    publication_contrasts: runs/network/dpmw_contrasts.csv
+    publication_mechanism: runs/network/dpmw_mechanism.csv
+    publication_utilization: runs/network/dpmw_utilization.csv
+    publication_gates: runs/network/dpmw_gates.csv
+    summary: runs/network/heldout_summary.json
+  reference_outputs:
+    raw_policies: runs/network/reference_trials.csv
+    raw_oracle: runs/network/oracle_trials.csv
+    publication_references: runs/network/dpmw_references.csv
+    publication_oracle: runs/network/dpmw_oracle.csv
+    publication_bootstrap: runs/network/dpmw_bootstrap.csv
+    publication_progressive_quality: runs/network/progressive_quality.csv
+    publication_readout_accuracy: runs/network/readout_accuracy.csv
+    publication_ablation: runs/network/dpmw_ablation.csv
+    summary: runs/network/reference_summary.json

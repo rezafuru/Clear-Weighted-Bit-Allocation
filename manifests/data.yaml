@@ -1,0 +1,52 @@
+dataset: AllClear
+official_repository: https://github.com/Zhou-Hangyu/allclear
+acquisition: Run ./run.sh prepare-data to select and extract native archives from the official endpoint.
+selection:
+  method: deterministic stride over official ROI split lists
+  roi_counts:
+    train: 280
+    val: 24
+    test: 48
+  selected_rois_sha256:
+    train: 8e20a2620922d7bc5b563e47df4ab3dbb0ed27279fc08ac9028032abb26941df
+    val: 42e1610112135337e747ab48f0e490e26b2790ca737d894175cf91996540693e
+    test: f5e29f7d3d63c36be11ae8d8db046626f8fcd8495fd94489203e2cfd3dca12d5
+  valprop:
+    source_split: val
+    method: proportional cloud-bin selection followed by source-path order
+    expected_source_frames: 2039
+    proportional_target: 500
+    expected_frames: 501
+    expected_rois: 24
+    selection_seed: 42
+    canonical_prefix: data/allclear/valprop
+    expected_bin_counts:
+      "0": 761
+      "1": 86
+      "2": 138
+      "3": 114
+      "4": 940
+    ordered_paths_sha256: 54f67283b5884f886681a37af10287f39250e0482ce1174cebf3432440a22d9c
+files:
+  s2_toa:
+    train: 25407
+    val: 2041
+    test: 4057
+  readable_labeled_pairs:
+    train: 25382
+    val: 2039
+    test: 4052
+modalities:
+  image: s2_toa
+  label: cld_shdw
+bands:
+  codec_rgb:
+    - 4
+    - 3
+    - 2
+  detector:
+    - 8
+    - 4
+    - 3
+    - 2
+  cloud_label: 2

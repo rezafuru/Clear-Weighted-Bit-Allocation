@@ -1,0 +1,13 @@
+view,aggregate,codec_seed,scheduler,x,value,unit,layer,cells
+dpmw_service_mix,four_seed_mean,,dpmw,1,0.746774571328,sent_byte_fraction,base,120
+dpmw_service_mix,four_seed_mean,,dpmw,2,0.671064621320,sent_byte_fraction,base,120
+dpmw_service_mix,four_seed_mean,,dpmw,3,0.738776522649,sent_byte_fraction,base,120
+dpmw_service_mix,four_seed_mean,,dpmw,4,0.709392830262,sent_byte_fraction,base,120
+dpmw_service_mix,four_seed_mean,,dpmw,5,0.722468091576,sent_byte_fraction,base,120
+dpmw_service_mix,four_seed_mean,,dpmw,6,0.705380259373,sent_byte_fraction,base,120
+deadline_yield,four_seed_mean,,dpmw,base,0.864738575477,clear_fraction,,120
+deadline_yield,four_seed_mean,,dpmw,full,0.835077320374,clear_fraction,,120
+deadline_yield,four_seed_mean,,fixed,base,0.812534923715,clear_fraction,,120
+deadline_yield,four_seed_mean,,fixed,full,0.380949459073,clear_fraction,,120
+deadline_yield,four_seed_mean,,interleave,base,0.432738493093,clear_fraction,,120
+deadline_yield,four_seed_mean,,interleave,full,0.087367239461,clear_fraction,,120

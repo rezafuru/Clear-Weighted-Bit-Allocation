@@ -1,0 +1,7 @@
+dataset,metric,method,threshold,value,secondary_value,ci95,n_seeds,anchors
+AllClear,capture_deletion,CloudScout Rule,0.7,0.053589214097470694,0.030806761785079465,,,
+AllClear,capture_deletion,Earth+ Rule,0.5,0.09761161263314165,0.0472633647512646,,,
+AllClear,bdrate_vs_cloud_agnostic,clear_weighted,,-37.63258187057744,,4.6309813633038335,4,"100,300,1000"
+CloudSEN12+,capture_deletion,CloudScout Rule,0.7,0.21189889320707464,0.16946542910425164,,,
+CloudSEN12+,capture_deletion,Earth+ Rule,0.5,0.287443036324271,0.1780444062973375,,,
+CloudSEN12+,bdrate_vs_cloud_agnostic,clear_weighted,,-26.40332874018248,,4.985511308196838,4,"100,300,1000"

@@ -1,0 +1,3 @@
+device,power_mode,encoder_size,component_sum_before_ms,component_sum_after_ms,meets_33ms_before,meets_33ms_after,component_margin_after_ms,j_per_frame_before,j_per_frame_after
+agx1,MAXN,full,23.63588137179613,6.049176588654518,true,true,26.951,0.03616816791663449,0.01830439237888173
+nano1,15W,full,46.00774098932743,19.58879904448986,false,true,13.411,0.1482521012531089,0.10316668451640067

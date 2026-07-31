@@ -1,0 +1,2 @@
+device,power_mode,clock_policy,encoder_size,execution,rail,idle_total_mw,mean_active_total_mw,window_s,frames
+nano1,15W,max,full,optimized,VDD_IN,5145.0,10369.72972972973,4.008405800908804,203

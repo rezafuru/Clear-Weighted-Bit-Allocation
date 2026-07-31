@@ -1,0 +1,8 @@
+extends: train_control.yaml
+experiment:
+  name: allclear-cloud-agnostic-network-selected
+  task: codec
+loss:
+  rate_weight: 4567.0
+runtime:
+  output: runs/network/ca

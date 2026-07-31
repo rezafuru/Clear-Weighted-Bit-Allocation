@@ -1,0 +1,12 @@
+extends: train_network_cw.yaml
+experiment:
+  name: allclear-progressive-interface
+  task: evaluate-progressive
+model:
+  checkpoint:
+progressive_evaluation:
+  split: test
+  batch_size: 16
+  layer_header_bytes: 16
+  readout_checkpoint: runs/network/readout/head_final.pt
+  output: runs/network/progressive.csv

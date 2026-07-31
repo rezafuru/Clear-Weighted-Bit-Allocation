@@ -1,0 +1,2 @@
+cells,optimal_status_count,max_mip_gap,outage_dpmw_to_bound_ratio,fixed_to_bound_gap_closed_fraction
+240,240,9.248228876522613e-07,0.8359997362388305,0.7348975473038661

@@ -1,0 +1,6 @@
+row_key,label,gain_pp,lower_bound_pp
+interrupted_full_vs_fixed,"Interrupted full, vs. fixed",45.4127861301,35.945708024
+interrupted_full_vs_interleave,"Interrupted full, vs. interleave",74.7710080912,65.7203503895
+interruption_specific_full_did,Interruption-specific full DiD,9.65875435603,8.4287222745
+interrupted_usable_vs_fixed,"Interrupted usable, vs. fixed",5.22036517624,2.88222444766
+matched_control_usable_vs_fixed,"Matched-control usable, vs. fixed",-1.991404934153537,

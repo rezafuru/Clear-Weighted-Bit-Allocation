@@ -1,0 +1,15 @@
+extends: base.yaml
+experiment:
+  name: allclear-joint-rd300-bootstrap
+  task: bootstrap
+method:
+  detector:
+    frozen: false
+training:
+  min_epochs: 12
+  mask_loss_weight: 1.0
+  positive_weight: 3.0
+  detach_rd_to_mask: false
+  best_metric: rd_loss
+runtime:
+  output: runs/bootstrap

@@ -1,0 +1,16 @@
+extends: base.yaml
+experiment:
+  name: entropy-backend-comparison
+  task: compare-entropy
+model:
+  checkpoint:
+comparison:
+  seed: 42
+  input_shape:
+    - 1
+    - 3
+    - 256
+    - 256
+  warmup: 5
+  iterations: 20
+  output: runs/entropy-comparison.json

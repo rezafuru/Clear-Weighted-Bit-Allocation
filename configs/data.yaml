@@ -1,0 +1,29 @@
+extends: base.yaml
+download:
+  official_repository: https://github.com/Zhou-Hangyu/allclear
+  output_root: data/allclear
+  metadata_dir: data/allclear-metadata
+  temporary_dir: data/allclear-downloads
+  workers: 8
+  retries: 8
+  keep_archives: false
+  selection: stride
+  roi_counts:
+    train: 280
+    val: 24
+    test: 48
+  selected_rois_sha256:
+    train: 8e20a2620922d7bc5b563e47df4ab3dbb0ed27279fc08ac9028032abb26941df
+    val: 42e1610112135337e747ab48f0e490e26b2790ca737d894175cf91996540693e
+    test: f5e29f7d3d63c36be11ae8d8db046626f8fcd8495fd94489203e2cfd3dca12d5
+  expected_s2_toa_files:
+    train: 25407
+    val: 2041
+    test: 4057
+  expected_labeled_pairs:
+    train: 25382
+    val: 2039
+    test: 4052
+  modalities:
+    - s2_toa
+    - cld_shdw

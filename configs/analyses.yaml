@@ -1,0 +1,10 @@
+experiment:
+  name: reported-spatial-analyses
+  task: analyses
+analysis:
+  codelength_input:
+  codelength_sha256: b1a812a4b07f30130c27bcf9fcdef9dd67f824946693f1154d19d7a44e8e467d
+  region_input:
+  region_sha256: e3c3d7f2c667893417b211a999c7718b86a48f6fdbc0ad8e48e90c02f78f2fb5
+  codelength_output: runs/codelength_ratio.csv
+  region_output: runs/region_sensitivity.csv

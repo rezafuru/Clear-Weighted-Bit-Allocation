@@ -1,0 +1,15 @@
+extends: train_network_cw.yaml
+experiment:
+  name: allclear-codec-native-readout
+  task: readout
+model:
+  checkpoint:
+readout:
+  train_split: train
+  validation_split: valprop
+  train_frames: 2000
+  validation_frames: 501
+  epochs: 40
+  batch_size: 16
+  learning_rate: 0.001
+  output: runs/network/readout/head_final.pt

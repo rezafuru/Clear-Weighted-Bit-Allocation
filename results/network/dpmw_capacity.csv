@@ -1,0 +1,13 @@
+profile,capacity_fraction,scheduler,deadline_full_fraction,codec_seed_count
+interrupted,0.25,deadline_interleave,0,4
+interrupted,0.25,dpmw,0.702173379374,4
+interrupted,0.25,fixed_two_stage,0.171836046249,4
+interrupted,0.35,deadline_interleave,0.174734478922,4
+interrupted,0.35,dpmw,0.967981261374,4
+interrupted,0.35,fixed_two_stage,0.590062871897,4
+matched_control,0.25,deadline_interleave,0.00193141671856,4
+matched_control,0.25,dpmw,0.772956537455,4
+matched_control,0.25,fixed_two_stage,0.251020559791,4
+matched_control,0.35,deadline_interleave,0.278337973569,4
+matched_control,0.35,dpmw,0.987206622175,4
+matched_control,0.35,fixed_two_stage,0.794061964358,4

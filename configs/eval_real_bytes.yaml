@@ -1,0 +1,12 @@
+extends: base.yaml
+experiment:
+  name: allclear-real-byte-evaluation
+  task: evaluate
+model:
+  checkpoint:
+evaluation:
+  split: test
+  batch_size: 1
+  real_bytes: true
+  clear_threshold: 0.5
+  output: runs/evaluation.csv

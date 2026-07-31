@@ -1,0 +1,11 @@
+extends: base.yaml
+experiment:
+  name: allclear-minnen-2018-mean-cloud-agnostic
+  task: codec
+model:
+  family: compressai_mbt2018_mean
+  quality: 6
+loss:
+  objective: uniform_mse
+runtime:
+  output: runs/minnen-2018-mean

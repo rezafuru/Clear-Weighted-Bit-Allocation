@@ -1,0 +1,119 @@
+format:
+  preferred: state_dict wrapper with aux_loss_tuned
+  accepted:
+    - state_dict wrapper
+    - model wrapper
+    - bare state mapping
+hash_algorithm: md5
+seed_matched_joint_rd300_detectors:
+  architecture: unet_medium_4band
+  training_selection: minimum_validation_rd_loss
+  rate_weight: 300
+  seed42: 85857bdeb93462d5e02863c8c0250f4b
+  seed43: a9fc63da68174dba551ed36523078bd0
+  seed44: 3beeec7f76ef1fa97a2dc3dbe9f18754
+  seed45: 24461b19bbf933bc9aea93de5c5f6251
+cloud_aware_full:
+  rate_100:
+    seed42: 53537eed4351c032b386c1a622750bfa
+    seed43: d60b3de651ef05a944a23999c25a9805
+    seed44: 1f5466c5aaa8ebfee5e4e33acf359f9b
+    seed45: c73576f9d0691bc53b0b8a3b97acb78d
+  rate_300:
+    seed42: a6262cae8e9130c7e5aaab6728ce17c2
+    seed43: 5efd038267ab2c207c257bb4e528e32a
+    seed44: 8f744a2554f222933f90a0031e17dfd2
+    seed45: a0332d65da89ed8849e91e943138bf55
+  rate_550:
+    seed42: e17aff0fa777024fb5f7336fe34ba85e
+    seed43: eafd322e3b643f562f1fd4e519308201
+    seed44: 4f9e7584d5fcf9d99f553e52751a3a82
+    seed45: 9b93e5811d43762962424158bf8371fe
+  rate_1000:
+    seed42: 5a7c3555e4d343cb1764b74f6f7e03c9
+    seed43: cc57fad8688d148a12452df89fd3f0ec
+    seed44: edad30b15ec8a0b913d473a19f9d18cc
+    seed45: 05f67b5d220582f6d1a648ee3bf04aff
+  rate_3000:
+    seed42: d9729faff0dd64f5da77ba0143605251
+    seed43: fbfd11a545c7031ac447b446e3b8557f
+    seed44: 6ab1082ecf4e52871d9f9efe6593feb1
+    seed45: fc2ff8f693404fa3dc65c7a0a31679f5
+cloud_agnostic_control:
+  rate_100:
+    seed42: 0e310cfde587ec6e2e1cadb1144bd38c
+    seed43: 927ec4371db3964b99bfb9229be3047e
+    seed44: f98f1da1c9bc8a0274d9f456984f748f
+    seed45: acabad793b714964dfe396fde63fe612
+  rate_300:
+    seed42: 3f808f26d4fddff5b06935c42560fedd
+    seed43: af784f3a0a23bb1f8aa015ca69812d61
+    seed44: bcb261cdac415601921d74973f4c4ffc
+    seed45: 56738efc777fb8d5a3ce506dc4bfabb5
+  rate_550:
+    seed42: e3ecabdd8d869944637e30085c0a021f
+    seed43: ff17f6a2839ffb56fcc01a079fd618fb
+    seed44: d59d57e19dfe54f6d8a2f0b257910207
+    seed45: e41f9974b6e0f12428baf08dd0eea216
+  rate_1000:
+    seed42: e002b18900cfed9e7908ad0b17fddc17
+    seed43: 0dfab1e1943590da4d54dc07c11ee572
+    seed44: cf05c03362769a1c2d8fce4172ffcbbc
+    seed45: 64240954119e75860f513a9ec5628ed2
+  rate_3000:
+    seed42: 412acc24956df08ac7e0af397ec268c5
+    seed43: 41155772607b6339c08baf4a96a10bab
+    seed44: 41bd6bce9596b93b71691c50e34a18f4
+    seed45: dda0a9356844d304208134fd7c801e24
+elic_cloud_agnostic:
+  rate_75:
+    seed42: ea0927b37d6e4d9fb675c46145d6fdfa
+    seed43: cb3a10fb899677f3ba60b1d6a87bde59
+    seed44: 7db9a0c45d2c5e92c42e6a25745a1a8f
+    seed45: 4879c92ba24116888e175bc7e4ff2dda
+  rate_150:
+    seed42: 8528127c4424de4f9ea324f17f371dd4
+    seed43: 5f2f37e7fbe60c61a60706e9f919fd99
+    seed44: ac5f117c039bb987604ec07bfeb2c15b
+    seed45: f1fe33fcbaea78bd11997762bb6a402b
+  rate_300:
+    seed42: 1f7576b246ee047bc92baa3a62719372
+    seed43: 009c4f1020b670ac63240db7c24860e2
+    seed44: 21dec449a656177e1fa6430ece36b274
+    seed45: b89be9f2228409788110d64631308275
+  rate_600:
+    seed42: b83ffc7656714b9036b94c4424348da0
+    seed43: 3bf76904cc3b86fc48706f2341b01597
+    seed44: 6cf3b1fc8fa9f10497b1b1f1ece32070
+    seed45: 2200c9b5ffb11c99926ee17ff8e5675a
+  rate_1200:
+    seed42: 318e648e7c7b464a65c9070e18ee25c2
+    seed43: 3bf4047a16a5e5dcb30c74f0d11ac4e2
+    seed44: 5f63112f55d9039a722747b8a7772a86
+    seed45: 98893c5045ed83750eefecf22bbb060d
+minnen_2018_mean_cloud_agnostic:
+  rate_75:
+    seed42: b439bcf2d247bcd7e459ab2828e7e493
+    seed43: c8dbe841c6dcd435c3cb96d19596fc7a
+    seed44: 40b9995604ed88852bb793c894b312a8
+    seed45: 26aae37134ca2291f8a7bb995e751f0e
+  rate_150:
+    seed42: 7ef35246bc82e2cedfa6a60b564a6a61
+    seed43: bea3c2db00d9c8cdaec09d212f47a4fd
+    seed44: 4f8dda29107d806ea2a6bc4dfbd5365f
+    seed45: 0e20bfec3649b58e4aa490be73e3d7e5
+  rate_300:
+    seed42: bc7c7aa79f518b498ff9b3c532b5eb4e
+    seed43: 5f6de0eaf3bc31f870196e918154e1e8
+    seed44: 3537df99e1eca8690fdb58ead154ff5e
+    seed45: acd1036715c8ce007c89a03c4a4bd32f
+  rate_600:
+    seed42: ad451ab03e0b064b7124004869c866cf
+    seed43: a8d412950de766e0d39ace39e526caeb
+    seed44: 15d7e183f2a8491eef8c9476e251b8f6
+    seed45: bd571911b2d74841851bf09274cf7b2e
+  rate_1200:
+    seed42: 7f00e99e970548a645980d833804c497
+    seed43: a6ca017aba35c7da32992ecd0285b8eb
+    seed44: c7ca3aa25627ce541b8ae4d05efbabfa
+    seed45: 7b7604dbc74e4cbf20642537fe784b27

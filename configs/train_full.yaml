@@ -1,0 +1,10 @@
+extends: base.yaml
+experiment:
+  name: allclear-clear-weighted-full
+  task: codec
+model:
+  encoder_size: full
+  N: 192
+  M: 192
+runtime:
+  output: runs/full

@@ -1,0 +1,18 @@
+extends: base.yaml
+experiment:
+  name: allclear-elic-cloud-agnostic
+  task: codec
+model:
+  family: compressai_elic2022_official
+  N: 192
+  M: 320
+  groups:
+    - 16
+    - 16
+    - 32
+    - 64
+    - 192
+loss:
+  objective: uniform_mse
+runtime:
+  output: runs/elic

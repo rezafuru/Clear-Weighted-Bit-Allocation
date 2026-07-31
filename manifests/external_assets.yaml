@@ -1,0 +1,93 @@
+allclear:
+  identifier: Zhou-Hangyu/allclear
+  official_repository: https://github.com/Zhou-Hangyu/allclear
+  command: ./run.sh prepare-data
+trained_checkpoints:
+  command: ./sweep.sh
+network_checkpoints:
+  hash_algorithm: sha256
+  clear_weighted_rd10000:
+    seed42: 369ffc85e33af865a624d3f12fa9aabb335beb7d359e2a461d9105b28eb9305b
+    seed43: df72e5c4d91cb120a4220259a69ce23100cb51a6b1af1000b5b7882d06e51492
+    seed44: 6e912689df5ecbd871284a38a3133c7f2befc654b77e119260c2b066bdf0fc78
+    seed45: 24bc0d4489d31f84329ae2cc74264e1d7abf4d6b32b5bfe164ffea78b62c005a
+  cloud_agnostic_rd4567:
+    seed42: a6d598a550b2b70d447577f68ed96dd32b7ecd5906927835fde02694e5ddfd3d
+    seed43: 68bdb1b2b9f4792b7b2f6f2b571a2f19d59c876857cb94ac636672eafba9d419
+    seed44: 268b02a5b18a3702b0752993f4d6618716472015c8d3f2092ad9e84cd6ab85eb
+    seed45: 931dff325f9269036bce5c9985acd6c266898aae0d925a72ba46c6d9459c27cc
+  clear_weighted_readout:
+    seed42: d5b89bdb6f6cd231ca5feca2e2bfdf1497b72bb6f5ada1e3ae4ca7482ad1d066
+    seed43: fbc29baa89efb58e034e12c4ecc1f1eefab85a1af79c330df85364d3fcaa644e
+    seed44: d39555aa4bf9ffc53b9599f749c0d94f6ff1aa3d8e8aeff4768ad2e8ff3432ee
+    seed45: af8d0108aa7efd810ef308fe4e31db13dbc8a81739725b96ef96e83f498638c5
+  cloud_agnostic_readout:
+    seed42: b6bf7e23de3edf8a36777137079bedf5986653377b59452f2989bb83605b0cc3
+    seed43: cc89a794f47552cf2988d3a3d983c70f09388ae19de4e3efb8fe7d6a12d81482
+    seed44: 63aa0702389a387292b3758660dcb0c64489e589ecbbb9f858cd2587a5bc8bc4
+    seed45: 0dbf68e012741f5dd050b55e1f0e43d522c3255cdeaf195f5dabcbc6d076a698
+network_evidence:
+  protocol: configs/network.yaml
+  source_implementations:
+    progressive_sha256: a25b775e35380ea2439e5f88ef66df4ee7b949e33dd25a4a7c863da7b62f1b3f
+    readout_sha256: 20ebfec576790f9a39f6d0c9b357083edbef3f19c995149d904d5e8042f0326b
+    dpmw_sha256: dc30cda6b0754a31b7e6a35d0d18f508ad630ef65e788da5b684f8f3c330220a
+    heldout_sha256: d21b005c317aa855c5ac629cb6148088c893c92980010655c9371c721b76041e
+  common_detector_test_sha256: 60bd21f8dc957df2867f6acf5102a5f071554b361e685eba24bee961c598cf87
+  heldout_adjudication:
+    selection_sha256: 0e0f216297fdc376ae936f3fe42810dce6fb6e60ffd2bfc3571f9ebb6e6bffc1
+    trials_sha256: c9e75b79ded966cec5e7035a122416558733588943929815283be8f7c765f000
+    contact_timings_sha256: 8853cb3f9b7f86efad1411ab875b577ade81ed7774cb543a243250aa5b694ff1
+    scheduler_audits_sha256: b01cf06c1465f6b168717b67cf8d0302adfb0c597ff23917864d46a98a79e47d
+    trial_rows: 720
+    contact_timing_rows: 21600
+    scheduler_audit_rows: 7200
+    reported_paper_eligibility: true
+    candidate_contact_time_p99_seconds: 0.03966489667072892
+    scheduler_median_ratio_to_incumbent: 0.02521611791903974
+paper_system_measurement:
+  retained_evidence: results/system_fused_p99.csv
+  protocol: configs/system.yaml
+  baseline_result_sha256: 1a270cdba651f7256afb0b2f33619cbb93d8680557a7e61d5130c1c3e2050351
+  optimized_result_sha256: a97755a68ab13249f24e7fba9b4c6bcc03150b5c338af7b356742c05a0279162
+  checkpoint:
+    seed: 45
+    hash_algorithm: md5
+    digest: a0332d65da89ed8849e91e943138bf55
+  input:
+    split: valprop
+    index: 0
+    path: val/roi17165/2022_1/s2_toa/roi17165_s2_toa_2022_1_19_median.tif
+    sha256: 2e9e544abe9203996bf7b98a7b278d3ab79bc40b9eb4d95030f95187c7715ba2
+  entropy_dump_sha256: 7b59e4903f6eed8635923a23e96979186f2adbc28313a93fc5d38fa0fb91ea83
+  entropy_tables:
+    path: assets/system_entropy_tables.npz
+    sha256: 950fb7c2d363c0ebc10a5b91d72b202d0b11c89047d7b7c4428cb9dec081e028
+  energy:
+    rail: VDD_IN
+    idle_subtracted: true
+    reference_summary:
+      path: assets/system_energy_nano1_15w_full_reference.csv
+      sha256: ccbebc78900515e9b99c57d9378d88bbabca486b09fd45d5bbf1cb91c4adc200
+    optimized_summary:
+      path: assets/system_energy_nano1_15w_full_optimized.csv
+      sha256: 8ccbc38c439e988dc280d53ee398117865c4aa613198c2e315cdb1d7ed7b5b66
+    baseline_j_per_frame: 0.1482521012531089
+    optimized_j_per_frame: 0.10316668451640067
+energy_size_comparison:
+  retained_evidence: results/system_energy_trace.csv
+  encoder_sizes:
+    full:
+      checkpoint_md5: a0332d65da89ed8849e91e943138bf55
+    half:
+      checkpoint_md5: e24e0185961fdad48aa936e974ea7914
+    quarter:
+      checkpoint_md5: bfcdaa0b3a6eebd96ab64cf76a71c21b
+  clock_policy: max
+  execution: optimized
+ranskit:
+  repository: https://github.com/rezafuru/RANSKit
+  revision: 5575e92537508011efdb89c3b9c941febb4ef068
+  command: Installed by setup.sh from the pinned package dependency.
+  api_contract: CdfTable and IndexedRansCoder
+  install_source: git+https://github.com/rezafuru/RANSKit.git@5575e92537508011efdb89c3b9c941febb4ef068

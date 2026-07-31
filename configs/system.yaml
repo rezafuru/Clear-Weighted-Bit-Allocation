@@ -1,0 +1,60 @@
+extends: base.yaml
+experiment:
+  name: allclear-system-measurement
+  task: system
+runtime:
+  device: cuda
+model:
+  checkpoint:
+system:
+  image_size: 256
+  warmup: 30
+  iterations: 100
+  quantile: 0.99
+  interpolation: linear
+  deadline_ms: 33.0
+  device_label: nano1
+  hostname: nano1
+  platform_model_path: /proc/device-tree/model
+  platform_model_contains: NVIDIA Jetson Orin Nano
+  cuda_name_contains: Orin
+  gpu_devfreq_path: /sys/class/devfreq/17000000.gpu
+  gpu_locked_frequency_hz: 612000000
+  emc_locked_frequency_hz: 3199000000
+  power_mode: 15W
+  clock_policy: max
+  precision: fp16
+  batch_size: 1
+  tensorrt: false
+  model_source: checkpoint
+  checkpoint_seed: 45
+  checkpoint_hash_algorithm: md5
+  checkpoint_digest: a0332d65da89ed8849e91e943138bf55
+  entropy_tables: assets/system_entropy_tables.npz
+  entropy_tables_sha256: 950fb7c2d363c0ebc10a5b91d72b202d0b11c89047d7b7c4428cb9dec081e028
+  entropy_dump_sha256: 7b59e4903f6eed8635923a23e96979186f2adbc28313a93fc5d38fa0fb91ea83
+  primary_encoder: full
+  encoder_sizes:
+    - full
+  input_source: allclear_valprop
+  input_split: valprop
+  input_index: 0
+  input_path: val/roi17165/2022_1/s2_toa/roi17165_s2_toa_2022_1_19_median.tif
+  input_sha256: 2e9e544abe9203996bf7b98a7b278d3ab79bc40b9eb4d95030f95187c7715ba2
+  tile_margin: 64
+  channels_last: true
+  cuda_graph: true
+  replay_checks: 5
+  energy_rail: VDD_IN
+  energy_csv:
+    full:
+      before:
+        path: assets/system_energy_nano1_15w_full_reference.csv
+        sha256: ccbebc78900515e9b99c57d9378d88bbabca486b09fd45d5bbf1cb91c4adc200
+      after:
+        path: assets/system_energy_nano1_15w_full_optimized.csv
+        sha256: 8ccbc38c439e988dc280d53ee398117865c4aa613198c2e315cdb1d7ed7b5b66
+  include_input_copy: true
+  include_entropy_coder: true
+  output: runs/system.json
+  fused_output: runs/system_fused_p99.csv

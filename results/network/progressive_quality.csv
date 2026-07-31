@@ -1,0 +1,2 @@
+split,images,eligible_images,base_clear_psnr_db,full_clear_psnr_db,base_to_full_loss_db,base_to_full_wire_fraction,codec_seeds
+test,16208,10804,44.62766624639244,46.5097461945185,1.8820799481260653,0.6593663842795069,4

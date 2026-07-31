@@ -1,0 +1,5 @@
+method,granularity,drop_threshold,deleted_clear_fraction,false_positive_component,designed_component
+keep-and-grade,none,,0.0,0.0,0.0
+CloudScout Rule,frame,0.7,0.053589214097470694,0.030806761785079465,0.02278245231239123
+Earth+ Rule,frame,0.5,0.09761161263314165,0.0472633647512646,0.05034824788187704
+Wang 2024,pixel,,0.073547,0.073547,0.0

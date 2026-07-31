@@ -1,0 +1,8 @@
+extends: train_full.yaml
+experiment:
+  name: allclear-clear-weighted-network-selected
+  task: codec
+loss:
+  rate_weight: 10000.0
+runtime:
+  output: runs/network/cw

@@ -1,0 +1,4 @@
+profile,metric,contrast,mean_normalized_auc_delta,standard_deviation,one_sided_l95,positive_l95,mean_gain_at_least_one_percentage_point,cell_satisfies_success_condition,per_seed,codec_seed_count
+physical,deadline_full_clear_fraction,cw_native_minus_ca_native,0.2024797366370161,0.024080962201355652,0.17414410867725846,True,True,True,"{""42"":0.1926242328976977,""43"":0.19308456876544255,""44"":0.1859422752907488,""45"":0.23826786959417534}",4
+physical,deadline_full_clear_fraction,cw_common_detector_minus_ca_common_detector,0.209267590479077,0.018568190737413497,0.18741873991314956,True,True,True,"{""42"":0.2100616746902464,""43"":0.20269438267445372,""44"":0.1900913828981966,""45"":0.2342229216534113}",4
+physical,deadline_full_clear_fraction,within_cw_native_minus_uniform,0.031554462127979854,0.0009347827831412474,0.030454520317316405,True,True,True,"{""42"":0.030956503534922963,""43"":0.03276658096573104,""44"":0.030696894223729898,""45"":0.031797869787535515}",4

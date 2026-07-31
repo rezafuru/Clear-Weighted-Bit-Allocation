@@ -1,0 +1,85 @@
+extends: eval_real_bytes.yaml
+experiment:
+  name: allclear-real-byte-sweep
+  task: evaluate-sweep
+sweep:
+  seeds:
+    - 42
+    - 43
+    - 44
+    - 45
+  output_root: runs/evaluation
+  arms:
+    cloud_aware:
+      label: cloud-aware improved-checkerboard
+      config: configs/train_full.yaml
+      run_directory: runs/full
+      rate_weights:
+        - 100
+        - 300
+        - 550
+        - 1000
+        - 3000
+    cloud_agnostic:
+      label: cloud-agnostic improved-checkerboard
+      config: configs/train_control.yaml
+      run_directory: runs/control
+      rate_weights:
+        - 100
+        - 300
+        - 550
+        - 1000
+        - 3000
+    elic:
+      label: ELIC cloud-agnostic
+      config: configs/train_elic.yaml
+      run_directory: runs/elic
+      rate_weights:
+        - 75
+        - 150
+        - 300
+        - 600
+        - 1200
+    minnen:
+      label: Minnen 2018 mean cloud-agnostic
+      config: configs/train_minnen.yaml
+      run_directory: runs/minnen-2018-mean
+      rate_weights:
+        - 75
+        - 150
+        - 300
+        - 600
+        - 1200
+  comparisons:
+    - method_arm: cloud_aware
+      method: cloud-aware improved-checkerboard
+      reference_arm: cloud_agnostic
+      reference: cloud-agnostic improved-checkerboard
+    - method_arm: cloud_aware
+      method: cloud-aware improved-checkerboard
+      reference_arm: elic
+      reference: ELIC cloud-agnostic
+    - method_arm: cloud_aware
+      method: cloud-aware improved-checkerboard
+      reference_arm: minnen
+      reference: Minnen 2018 mean cloud-agnostic
+    - method_arm: cloud_aware
+      method: cloud-aware improved-checkerboard
+      reference_result: results/baseline_rd.csv
+      reference_engine: JPEG2000
+      reference: JPEG2000
+      reference_rows: 8
+      reference_points: 8
+    - method_arm: cloud_agnostic
+      method: cloud-agnostic improved-checkerboard
+      reference_arm: elic
+      reference: ELIC cloud-agnostic
+aggregation:
+  expected_images: 4052
+  minimum_ci_seeds: 3
+  reference_quality_floor_db: 38.0
+  integration_samples: 2048
+  estimator: trapezoid
+  rd_output: runs/evaluation/rd_curves_per_seed.csv
+  per_seed_output: runs/evaluation/bdrate_per_seed.csv
+  bdrate_output: runs/evaluation/bdrate.csv

@@ -1,0 +1,2 @@
+device,power_mode,encoder_size,precision,batch_size,clock_policy,tensorrt,warmups,n_calls,quantile,interpolation,target_ms,p99_before_ms,p99_after_ms,margin_before_ms,margin_after_ms,latency_reduction_pct,j_per_frame_before,j_per_frame_after,energy_reduction_pct
+nano1,15W,full,fp16,1,max,false,30,100,0.99,linear,33.0,47.03409316018224,19.88942959345877,-14.034093160182238,13.110570406541228,57.71273929801922,0.1482521012531089,0.10316668451640067,30.411317179062756

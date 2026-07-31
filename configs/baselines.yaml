@@ -1,0 +1,52 @@
+internal:
+  cloud_agnostic:
+    family: improved_checkerboard
+    objective: uniform_mse
+    N: 192
+    M: 192
+    rate_weights:
+      - 100
+      - 300
+      - 550
+      - 1000
+      - 3000
+learned:
+  elic:
+    family: compressai_elic2022_official
+    objective: uniform_mse
+    rate_weights:
+      - 75
+      - 150
+      - 300
+      - 600
+      - 1200
+  minnen_2018_mean:
+    family: compressai_mbt2018_mean
+    objective: uniform_mse
+    rate_weights:
+      - 75
+      - 150
+      - 300
+      - 600
+      - 1200
+classical:
+  jpeg2000:
+    implementation: OpenJPEG
+    input_bit_depth: 8
+    transform: irreversible_9_7
+    codestream: raw_j2k
+    charge_headers: true
+    strip_comment_markers: true
+    split: test
+    images: 4052
+    clear_psnr_floor_db: 38.0
+    compression_ratios:
+      - 200
+      - 250
+      - 320
+      - 400
+      - 500
+      - 600
+      - 700
+      - 850
+      - 2500

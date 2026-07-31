@@ -1,0 +1,6 @@
+method,reference,anchor_count,split,byte_change_pct,ci95_pct,n_seeds
+cloud-aware improved-checkerboard,cloud-agnostic improved-checkerboard,5,test,-38.99041933978217,7.377500039813618,4
+cloud-aware improved-checkerboard,ELIC cloud-agnostic,5,test,-47.819686225003124,7.401300431997591,4
+cloud-aware improved-checkerboard,Minnen 2018 mean cloud-agnostic,5,test,-42.04483253748908,6.41681990337857,4
+cloud-aware improved-checkerboard,JPEG2000,5,test,-62.179020196964515,4.742446546409159,4
+cloud-agnostic improved-checkerboard,ELIC cloud-agnostic,5,test,-13.724276465166907,4.0543977131429365,4

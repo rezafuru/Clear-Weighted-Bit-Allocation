@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools==83.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clear-weighted-codec"
+version = "0.1.0"
+description = "Code for Clear-Weighted Bit Allocation for Satellite Downlinks"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+  "numpy==1.26.4",
+  "PyYAML==6.0.3",
+  "scipy==1.17.1",
+]
+
+[project.optional-dependencies]
+figures = [
+  "matplotlib==3.11.0",
+  "Pillow==12.2.0",
+]
+paper = [
+  "compressai==1.2.8",
+  "matplotlib==3.11.0",
+  "Pillow==12.2.0",
+  "pytorch-msssim==1.0.0",
+  "ranskit @ git+https://github.com/rezafuru/RANSKit.git@5575e92537508011efdb89c3b9c941febb4ef068",
+  "rasterio==1.4.4",
+  "torch==2.12.1",
+]
+
+[project.scripts]
+clear-codec = "clear_weighted_codec.cli:main"
+clear-figures = "clear_weighted_visualization.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]

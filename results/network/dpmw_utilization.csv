@@ -1,0 +1,4 @@
+profile,scheduler,capacity_utilization,cells
+interrupted,deadline_interleave,0.9971932680297041,120
+interrupted,dpmw,0.9971932680297041,120
+interrupted,fixed_two_stage,0.9971932680297041,120

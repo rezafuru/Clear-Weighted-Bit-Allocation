@@ -1,0 +1,39 @@
+experiment:
+  name: cloudsen12-frozen-transfer
+  task: transfer
+transfer:
+  allclear_deletion_result: results/capture_deletion.csv
+  cloudsen_deletion_input:
+  cloudsen_deletion_sha256: f97b1e121b607bbfc3703d354057c16e953adcbd25f2d07ab1783bee27f733de
+  allclear_ground_truth_input:
+  allclear_ground_truth_sha256: 46e6b64bde0e9035e9d9b6192eb8a72f83d62ef9e467f08d80f31b0ef8f58a2e
+  allclear_detector_input:
+  allclear_detector_sha256: 5bb5b7ddcd9d218f99340f3489189b26e47ac7b9cd02b930dfbaf5c7ebf12527
+  rate_distortion_input:
+  rate_distortion_sha256: a9fde50f902cc76556c33f6c317e8dde12ff21e0ae5f069c4a4c215f58a68214
+  anchors:
+    - 100
+    - 300
+    - 1000
+  codec_seeds:
+    - 42
+    - 43
+    - 44
+    - 45
+  deletion_cloud_covers:
+    - 0.1
+    - 0.3
+    - 0.5
+    - 0.67
+    - 0.8
+    - 0.9
+  backlog_seeds:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+  backlog_frames: 4000
+  patch_pixels: 65536
+  output: runs/transfer.csv
+  deletion_ceiling_output: runs/deletion_ceiling.csv
